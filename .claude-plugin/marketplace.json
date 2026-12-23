@@ -1,0 +1,15 @@
+{
+  "name": "zuvosign",
+  "owner": { "name": "ZuvoSign", "email": "hello@zuvosign.com" },
+  "metadata": { "description": "ZuvoSign's plugins for Claude Code." },
+  "plugins": [
+    {
+      "name": "zuvosign",
+      "source": "./",
+      "description": "Send PDFs for e-signature, see who has signed, send reminders, get the signed PDF and check signed PDFs, with your own ZuvoSign account.",
+      "version": "1.1.0",
+      "category": "productivity",
+      "homepage": "https://zuvosign.com/integrations/ai-assistants"
+    }
+  ]
+}

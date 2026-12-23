@@ -1,0 +1,16 @@
+{
+  "name": "zuvosign",
+  "displayName": "ZuvoSign",
+  "version": "1.1.0",
+  "description": "Send PDFs for e-signature, see who has signed, send reminders, get the signed PDF and check signed PDFs, with your own ZuvoSign account.",
+  "author": { "name": "ZuvoSign", "email": "hello@zuvosign.com", "url": "https://zuvosign.com" },
+  "homepage": "https://zuvosign.com/integrations/ai-assistants",
+  "repository": "https://github.com/zuvosign/claude-plugin",
+  "license": "MIT",
+  "keywords": ["e-signature", "esign", "pdf", "signature", "contracts", "verify"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://zuvosign.com/developers/docs/ai-assistants",
+  "supportUrl": "https://zuvosign.com/contact",
+  "privacyPolicyUrl": "https://zuvosign.com/legal/privacy",
+  "termsOfServiceUrl": "https://zuvosign.com/legal/terms"
+}

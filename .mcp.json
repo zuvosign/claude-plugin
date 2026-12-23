@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zuvosign": {
+      "type": "http",
+      "url": "https://api.zuvosign.com/mcp"
+    }
+  }
+}
