@@ -4,6 +4,9 @@ Send PDFs for e-signature from Claude Code, see who has signed, send reminders, 
 signatures in any PDF, with your own ZuvoSign account. The plugin adds the ZuvoSign MCP server
 (`https://api.zuvosign.com/mcp`) and a skill that tells Claude when and how to use it.
 
+ZuvoSign gives solo businesses and freelancers free unlimited eSign (fair use applies), and gives developers an
+eSignature API. The Free plan costs $0 and needs no card.
+
 ## Install
 
 ```text
@@ -27,6 +30,6 @@ Sending is a separate step: Claude shows you what will be sent and asks first.
 - Guide: https://zuvosign.com/integrations/ai-assistants
 - Privacy: https://zuvosign.com/legal/privacy
 - Terms: https://zuvosign.com/legal/terms
-- Support: hello@zuvosign.com
+- Support: https://zuvosign.com/contact
 
 Signatures are simple electronic signatures with an audit trail and the ZuvoSign seal.
